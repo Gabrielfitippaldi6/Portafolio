@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio – Gabriel Fitippaldi</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Portafolio de Gabriel Fitippaldi — proyectos en Python, Java y web." />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">GF</a>
+      <ul class="nav-links">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto" class="btn btn-primary">Contacto</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Hola, soy <span class="grad">Gabriel Fitippaldi</span></h1>
+        <p class="lead">
+          Estudiante de informática. Me gustan Python, Java y crear experiencias web simples y rápidas.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-ghost" href="#sobre-mi">Conocer más</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="stats">
+          <div>
+            <strong>+10</strong>
+            <span>mini-proyectos</span>
+          </div>
+          <div>
+            <strong>2°</strong>
+            <span>Año UTU</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Aprendiendo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="proyectos" class="section container">
+      <h2 class="section-title">Proyectos</h2>
+      <div class="grid">
+        <!-- Proyecto 1 -->
+        <article class="card">
+          <div class="card-badge">Python</div>
+          <h3>Calculadora de Probabilidades</h3>
+          <p>App simple para calcular probabilidades y combinatoria. Interfaz web en una sola página.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">HTML</span>
+            <span class="tag">Lógica</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-secondary" href="#" target="_blank" rel="noopener">Ver código</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="card">
+          <div class="card-badge">Java</div>
+          <h3>Calculadora con Menú</h3>
+          <p>CLI en Java con suma, resta, multiplicación y división, validación de errores y bucle de menú.</p>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">POO</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-secondary" href="#" target="_blank" rel="noopener">Ver código</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="card">
+          <div class="card-badge">Web</div>
+          <h3>Blog de Autos</h3>
+          <p>Maqueta de blog para comparar modelos, votos de la comunidad y ranking por país.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-secondary" href="#" target="_blank" rel="noopener">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section container">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="about">
+        <p>
+          Soy un entusiasta del deporte y la tecnología. Programo en Python y Java, y estoy construyendo
+          proyectos para aprender y aportar. Busco prácticas y colaboraciones.
+        </p>
+        <ul class="about-list">
+          <li>⚙️ Enfoque: soluciones simples, código limpio.</li>
+          <li>📚 Intereses: web, automatización, aprendizaje constante.</li>
+          <li>🚀 Objetivo: crear una página de autos con comunidad activa.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="section container">
+      <h2 class="section-title">Contacto</h2>
+      <form class="contact">
+        <label>
+          Nombre
+          <input type="text" placeholder="Tu nombre" required />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="tunombre@email.com" required />
+        </label>
+        <label>
+          Mensaje
+          <textarea rows="4" placeholder="¿En qué podemos colaborar?"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Enviar</button>
+        <p class="muted">* Este formulario es de ejemplo (sin backend).</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Gabriel Fitippaldi</p>
+      <ul class="social">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="#" aria-label="Email">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Año automático y menú móvil sin librerías
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.menu-toggle');
+    const links  = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  </script>
+</body>
+</html>
